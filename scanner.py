@@ -16,12 +16,13 @@ from utils import (
 )
 
 # The reference fiducial rectangles sizes
-rectWidth = 25
-rectHeight = 15
-
+#rectWidth = 15.4
+#rectHeight = 9.25
+rectWidth = 16.9
+rectHeight = 10.15
 # HSV ranges for laser line detection
-hsvMin = (150, 20, 78)
-hsvMax = (200, 255, 255)
+hsvMin = (73, 0, 225)
+hsvMax = (90, 255, 255)
 
 # Kernels for opening-closing
 kernel2 = np.ones((2, 2), np.uint8)
