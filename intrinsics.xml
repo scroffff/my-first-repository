@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<opencv_storage>
+<RMS>0.3</RMS>
+<K type_id="opencv-matrix">
+  <rows>3</rows>
+  <cols>3</cols>
+  <dt>d</dt>
+  <data>
+    2.321656179309534e+03 0. 1.206856287105986e+03 
+    0. 2.314477642201236e+03 1.014580037236277e+03 
+    0. 0. 1.</data></K>
+<dist type_id="opencv-matrix">
+  <rows>1</rows>
+  <cols>5</cols>
+  <dt>d</dt>
+  <data>
+    -0.064327922126795 0.154270131361488
+    -0.003671230365236 -0.003671230365236 -0.212820937409099</data></dist>
+</opencv_storage>
